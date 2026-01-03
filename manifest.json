@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Focus Radio",
+  "version": "1.0",
+  "description": "Prevents YouTube doom-scrolling while allowing music/podcasts for work.",
+  "permissions": ["storage", "scripting", "activeTab"],
+  "host_permissions": ["*://www.youtube.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["*://www.youtube.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"]
+    }
+  ],
+  "action": {
+    "default_title": "Focus Radio",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
